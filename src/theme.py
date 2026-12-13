@@ -35,7 +35,7 @@ def apply_theme(widget) -> None:
     style.configure(".", background=bg, foreground=fg, font=(config.FONT, 9), bordercolor=line, lightcolor=bg, darkcolor=bg, focuscolor=bg, troughcolor=bg)
 
     style.configure("TFrame", background=bg)
-    style.configure("Card.TFrame", background=card, bordercolor=line, relief="solid", borderwidth=1)
+    style.configure("Card.TFrame", background=card, bordercolor=line, relief="solid", borderwidth=2)
     style.configure("Plain.Card.TFrame", background=card, borderwidth=0, relief="flat")
     style.configure("TLabel", background=bg, foreground=fg)
     style.configure("Card.TLabel", background=card, foreground=fg)

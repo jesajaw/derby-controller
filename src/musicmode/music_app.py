@@ -308,8 +308,7 @@ class MusicModeWindow(tk.Toplevel):
         self.artist_label.pack(anchor="w")
 
         size = config.VIZ_MIN_SIZE
-        self.disc_canvas = tk.Canvas(parent, width=size, height=size, bg=colors["BG_LIGHT"],
-                                     highlightthickness=1, highlightbackground=colors["LINE"])
+        self.disc_canvas = tk.Canvas(parent, width=size, height=size, bg=colors["BG_LIGHT"], highlightthickness=2, highlightbackground=colors["LINE"])
         self.disc_canvas.grid(row=1, column=0, sticky="nsew", pady=(0, 10))
         canvas = self.disc_canvas
         bg = colors["BG_LIGHT"]
@@ -630,7 +629,7 @@ class MusicModeWindow(tk.Toplevel):
             y = 4 + i * row_h
             self.meter_canvas.create_text(4, y + 8, text=BAND_LABELS[name].upper(), anchor="w",
                                           fill=colors["MUTED"], font=(FONT, 8, "bold"))
-            self.meter_canvas.create_rectangle(bar_x0, y + 2, bar_x1, y + 14, outline=colors["LINE"])
+            self.meter_canvas.create_rectangle(bar_x0, y + 2, bar_x1, y + 14, outline=colors["LINE"], width=2)
             self._meter_fill[name] = self.meter_canvas.create_rectangle(bar_x0, y + 2, bar_x0, y + 14,
                                                                         fill=self._band_colour[name], outline="")
             self._meter_lamp[name] = self.meter_canvas.create_oval(bar_x1 + 14, y + 1, bar_x1 + 30, y + 15,
